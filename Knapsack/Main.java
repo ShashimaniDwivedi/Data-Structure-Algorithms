@@ -24,10 +24,10 @@ public class Main {
 
     public static void main(String[] args) {
 
-        int[] wt = { 1, 3, 4, 5 };
-        int[] val = { 1, 4, 5, 7 };
+        int[] wt = { 10, 20, 30 };
+        int[] val = { 60, 100, 120 };
 
-        int W = 7;
+        int W = 50;
 
         System.out.println(knapsack(wt, val, W, wt.length));
     }
