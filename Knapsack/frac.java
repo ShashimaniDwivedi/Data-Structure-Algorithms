@@ -36,6 +36,6 @@ public class frac {
         int[] val = { 60, 100, 120 };
         int[] wt = { 10, 20, 30 };
         int capacity = 50;
-        System.out.println(fractionalKnapSack(val, wt, capacity));
+        System.out.println("Maximum Profit is : " + fractionalKnapSack(val, wt, capacity));
     }
 }
