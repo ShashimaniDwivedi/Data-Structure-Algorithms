@@ -6,7 +6,7 @@ class Parent {
 
 class Child extends Parent {
     // if we dont define any constructor
-    // then java automatically add a default construcotr behind the scene
+    // then java automatically add a default constructor behind the scene
     // like child(){
     // super()
     // }
