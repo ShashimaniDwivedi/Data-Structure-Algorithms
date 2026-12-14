@@ -15,7 +15,8 @@ class C implements A, B {
     public void show() {
         // we want a show
         // System.out.println("C");
-        A.super.show();
+        // show();//StackOverFlow Error
+        // A.super.show();
     }
 }
 
