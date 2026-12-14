@@ -5,7 +5,7 @@ public class AllQueue {
     // ================= LINEAR QUEUE =================
     static class LinearQueue {
         int[] arr;
-        int front = 0;
+        int front = -1;
         int rear = -1;
         int cap;
 
@@ -19,11 +19,13 @@ public class AllQueue {
                 System.out.println("Queue Overflow");
                 return;
             }
+            if (front == -1)
+                front = 0;
             arr[++rear] = value;
         }
 
         void dequeue() {
-            if (front > rear) {
+            if (front > rear || front == -1) {
                 System.out.println("Queue Underflow");
                 return;
             }
@@ -50,7 +52,6 @@ public class AllQueue {
             System.out.println();
         }
     }
-
 
     // ================= CIRCULAR QUEUE =================
     static class CircularQueue {
@@ -131,7 +132,6 @@ public class AllQueue {
             System.out.println();
         }
     }
-
 
     // ================= DEQUE =================
     static class Deque {
@@ -235,7 +235,6 @@ public class AllQueue {
         }
     }
 
-
     // ================= PRIORITY QUEUE =================
     static class PriorityQueue {
         int[] arr;
@@ -302,7 +301,6 @@ public class AllQueue {
             System.out.println();
         }
     }
-
 
     // ================= MAIN MENU =================
 
@@ -380,7 +378,6 @@ public class AllQueue {
 
                     break;
 
-
                 // -------- CIRCULAR QUEUE --------
                 case 2:
 
@@ -426,7 +423,6 @@ public class AllQueue {
                     }
 
                     break;
-
 
                 // -------- DEQUE --------
                 case 3:
@@ -480,7 +476,6 @@ public class AllQueue {
 
                     break;
 
-
                 // -------- PRIORITY QUEUE --------
                 case 4:
 
@@ -526,7 +521,6 @@ public class AllQueue {
                     }
 
                     break;
-
 
                 default:
                     System.out.println("Invalid Choice");
