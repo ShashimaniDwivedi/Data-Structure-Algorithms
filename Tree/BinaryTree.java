@@ -45,7 +45,7 @@ public class BinaryTree {
     public static void levelOrderTraversal(Node root) {
         if (root == null)
             return;
-        Queue<Node> q = new LinkedList<>();
+        Queue<Node> q = new java.util.LinkedList<>();
         q.add(root);
         while (!q.isEmpty()) {
             Node current = q.remove();
@@ -138,7 +138,7 @@ public class BinaryTree {
             return;
         }
 
-        Queue<Node> q = new LinkedList<>();
+        Queue<Node> q = new java.util.LinkedList<>();
         q.add(root);
 
         while (!q.isEmpty()) {
